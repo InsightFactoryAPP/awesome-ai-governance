@@ -31,6 +31,7 @@ under the same published contribution criteria.
 
 *Dedicated platforms and control planes for governing AI agent behavior, enforcing policies, and maintaining trust at runtime.*
 
+- [Agent Barn](https://agentbarn.dev) - Open-source (Apache-2.0) control plane for AI agents. Every conversation, tool call, log and cost is recorded. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
 - [Agent Governance Toolkit (AGT)](https://github.com/microsoft/agent-governance-toolkit) - Production governance layer for autonomous agents with a policy enforcement kernel (<0.1ms p99), execution rings (Ring 0-3), cryptographic Merkle audit logs, and integrations across LangChain, CrewAI, AutoGen, Google ADK, and more. Python + .NET + Rust. Now stewarded by the Agentic AI Foundation. Provides the software governance layer that integrates with hardware-attested enforcement via cMCP. ★4000+
 - [Bifrost](https://github.com/maximhq/bifrost) - Go-native, OpenAI-compatible gateway for runtime AI governance at the model and tool boundary, enforcing guardrails, rate limits, fine-grained access controls, and usage tracking while supporting MCP gateway flows with logs, metrics, and tracing.
 - [Coral Server](https://github.com/Coral-Protocol/coral-server) - Agent coordination and trust server enabling safe multi-agent collaboration with structured communication protocols.
